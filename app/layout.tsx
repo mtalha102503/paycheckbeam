@@ -3,6 +3,7 @@ import Link from "next/link";
 import "./globals.css";
 import { SITE_URL, SITE_NAME } from "@/lib/site";
 import SiteHeader, { LogoMark } from "@/components/SiteHeader";
+import GoogleAnalytics from "@/components/GoogleAnalytics";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -43,6 +44,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
       <body className="flex min-h-full flex-col bg-white font-sans text-slate-900">
+        <GoogleAnalytics />
         <SiteHeader />
 
         <main className="flex-1">{children}</main>
