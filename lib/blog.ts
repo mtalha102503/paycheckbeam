@@ -1,5 +1,6 @@
 import type { ComponentType } from "react";
 import HowToReadPayStub from "@/components/BlogPosts/HowToReadPayStub";
+import HowToCalculateOvertimePay from "@/components/BlogPosts/HowToCalculateOvertimePay";
 
 export interface BlogPostMeta {
   slug: string;
@@ -49,6 +50,17 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     dateModified: "2026-11-15",
     readMinutes: 11,
     component: HowToReadPayStub,
+  },
+  {
+    slug: "how-to-calculate-overtime-pay",
+    title: "How to Calculate Overtime Pay (2026): Time-and-a-Half, the FLSA Rules, and the No-Tax-on-Overtime Deduction",
+    description:
+      "How to calculate overtime pay under the FLSA: the regular-rate formula, worked examples for hourly, two-rate and salaried workers, daily-overtime states, and the 2026 no-tax-on-overtime deduction.",
+    date: "December 5, 2026",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    readMinutes: 22,
+    component: HowToCalculateOvertimePay,
   },
 ];
 
