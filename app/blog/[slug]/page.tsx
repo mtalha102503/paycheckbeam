@@ -52,6 +52,7 @@ export default async function BlogPostPage({
   if (!post) notFound();
   const Post = post.component;
   const url = `${SITE_URL}/blog/${post.slug}`;
+  const relatedPosts = BLOG_POSTS.filter((p) => p.slug !== post.slug);
 
   const jsonLd: Record<string, unknown> = {
     "@context": "https://schema.org",
@@ -161,6 +162,37 @@ export default async function BlogPostPage({
           </Link>
         </div>
       </section>
+
+      {/* Related guides */}
+      {relatedPosts.length > 0 && (
+        <section className="mt-12">
+          <h2 className="text-2xl font-extrabold tracking-tight text-slate-900">
+            Related guides
+          </h2>
+          <div className="mt-5 grid gap-5 sm:grid-cols-2">
+            {relatedPosts.map((related) => (
+              <Link
+                key={related.slug}
+                href={`/blog/${related.slug}`}
+                className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-blue-600/40 hover:shadow-md"
+              >
+                <p className="text-xs font-bold uppercase tracking-wide text-slate-400">
+                  {related.date} · {related.readMinutes} min read
+                </p>
+                <h3 className="mt-2 text-lg font-extrabold leading-snug text-slate-900 hover:text-blue-600">
+                  {related.title}
+                </h3>
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-slate-600">
+                  {related.description}
+                </p>
+                <span className="mt-4 text-sm font-bold text-blue-600">
+                  Read guide →
+                </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }
