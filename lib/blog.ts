@@ -1,6 +1,7 @@
 import type { ComponentType } from "react";
 import HowToReadPayStub from "@/components/BlogPosts/HowToReadPayStub";
 import HowToCalculateOvertimePay from "@/components/BlogPosts/HowToCalculateOvertimePay";
+import SalaryToHourlyCalculator from "@/components/BlogPosts/SalaryToHourlyCalculator";
 
 export interface BlogPostMeta {
   slug: string;
@@ -61,6 +62,17 @@ export const BLOG_POSTS: BlogPostMeta[] = [
     dateModified: "2026-12-05",
     readMinutes: 22,
     component: HowToCalculateOvertimePay,
+  },
+  {
+    slug: "salary-to-hourly-calculator",
+    title: "Salary to Hourly Calculator (2026): How to Convert Your Annual Salary to an Hourly Rate",
+    description:
+      "Convert any annual salary to an hourly rate: divide by your total hours in the year — 2,080 for a standard 40-hour week. Worked tables for $30,000 to $150,000, adjustments for part-time hours and unpaid leave, and the reverse conversion, hourly to salary.",
+    date: "December 7, 2026",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    readMinutes: 13,
+    component: SalaryToHourlyCalculator,
   },
 ];
 
