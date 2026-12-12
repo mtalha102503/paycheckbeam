@@ -13,6 +13,13 @@ export const metadata: Metadata = {
   },
   description:
     "Free paycheck calculator for 2026. See your take-home pay after federal, Social Security, Medicare, and state taxes — for every state, with the official 2026 IRS withholding tables.",
+  icons: {
+    icon: [
+      { url: "/icon", type: "image/png", sizes: "512x512" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: [{ url: "/apple-icon", type: "image/png", sizes: "180x180" }],
+  },
   verification: {
     google: "z9iH5O3niK-GMVfuP93Rf_bOcTPkvoH_3snQQFT6sVM",
   },
